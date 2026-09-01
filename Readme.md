@@ -9,7 +9,7 @@ A reference implementation of **FaFROST**, a two-round threshold Schnorr signatu
 
 > **[Fully Adaptive FROST with Identifiable Aborts from AOMDL](https://eprint.iacr.org/2025/1950)**  
 > Ruben Baecker, Paul Gerhart, Davide Li Calsi, Luigi Russo, Dominique Schröder, Arkady Yerukhimovich.  
-> Cryptology ePrint Archive, Paper 2025/1950.
+> ASIACRYPT 2026
 
 The crate implements the full signing stack (dealer key generation, two-round signing with pairwise blinding, aggregation, verification, and identifiable aborts), generic over a `Ciphersuite`. Three ciphersuites ship:
 
@@ -21,7 +21,8 @@ The crate implements the full signing stack (dealer key generation, two-round si
 
 The same signing stack therefore produces signatures usable **on Bitcoin** (BIP-340) *and* verifiable by **any standard Ed25519 verifier**, including `ed25519-dalek`'s strict `verify_strict` (see [EdDSA interop](#eddsa--ed25519-interop)).
 
-> ⚠️ **Prototype.** This is a research proof-of-concept. It has **not** been security-audited, key generation is an **idealized dealer**, and it **must not** be used in production.
+> [!WARNING]
+> **Prototype.** This is a research proof-of-concept. It has **not** been security-audited, key generation is an **idealized dealer**, and it **must not** be used in production.
 
 ## Repository structure
 
